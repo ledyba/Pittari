@@ -7,7 +7,7 @@ RUN apt-get update \
  && apt-get -y install --no-install-recommends pkg-config libssl-dev git
 
 COPY . .
-RUN cargo install --path crates/pittari-web --bin pittari-web
+RUN cargo install --locked --path crates/pittari-web --bin pittari-web
 
 FROM rust:slim
 
